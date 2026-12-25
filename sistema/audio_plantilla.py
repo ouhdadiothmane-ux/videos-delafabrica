@@ -37,10 +37,16 @@ def lp(x, f):
     return sosfilt(butter(2, f, btype="low", fs=SR, output="sos"), x)
 
 # ---- music: 96 bpm, Fmaj7 - Dm9 - Bbmaj7 - C6, soft pad + bell arpeggio + shaker
-bpm = 84
+MUSICAS = {
+    'suave': (84, [[50, 54, 57, 61], [47, 50, 54, 57], [43, 47, 50, 54], [45, 49, 52, 54]]),
+    'alegre': (104, [[48, 52, 55, 59], [45, 48, 52, 55], [41, 45, 48, 52], [43, 47, 50, 53]]),
+    'misterio': (76, [[45, 48, 52, 55], [41, 45, 48, 52], [43, 46, 50, 53], [40, 44, 47, 50]]),
+    'elegante': (92, [[53, 57, 60, 64], [50, 53, 57, 60], [46, 50, 53, 57], [48, 52, 55, 57]]),
+}
+bpm, _CH = MUSICAS.get(R.GUION.get('musica', 'suave'), MUSICAS['suave'])
 beat = 60 / bpm
 bar = beat * 4
-chords = [[50, 54, 57, 61], [47, 50, 54, 57], [43, 47, 50, 54], [45, 49, 52, 54]]
+chords = _CH
 nbars = int(np.ceil(T / bar))
 for b in range(nbars):
     ch = chords[b % 4]
@@ -166,26 +172,27 @@ def screw(d):
 
 
 st = R.starts
-names = ["hook", "pig", "emu", "q1", "ton", "llen", "q2", "esp", "end"]  # brocha,pig,tamiz,q1,prensa,estuche,q2,brocha,end
-S = dict(zip(names, st))
-for i, s in enumerate(st[1:]):
-    add(whoosh(), s - 0.2, 0.2, pan=-0.3 if i % 2 else 0.3)
-add(chime(88), S["hook"] + 0.4, 0.07)
-for q in ("q1", "q2"):
-    for k in range(5):
-        add(tick(), S[q] + 0.8 + k * 1.0, 0.35)
-        add(tick(), S[q] + 1.3 + k * 1.0, 0.18)
-    add(ding_ok(), S[q] + 5.8, 0.16)
-add(pour(6.0) * 0.6, S["pig"] + 0.5, 0.12)
-add(hum(7.0) * 1.3, S["emu"] + 0.3, 0.07)
-for k in range(5):
-    add(plop(), S["ton"] + 0.8 + k * 1.2, 0.1)
-add(hum(7.0), S["llen"] + 0.3, 0.06)
-for k in range(3):
-    add(clink(), S["llen"] + 1.5 + k * 2.0, 0.12)
-for k in range(8):
-    add(chime(96 + (k % 4) * 2), S["end"] + 0.4 + k * 0.35, 0.03, pan=-0.6 + k * 0.17)
-add(chime(84), S["end"] + 1.2, 0.10)
+tipos = [d["tipo"] for d in R.GUION["escenas"]]
+for i, s0 in enumerate(st[1:]):
+    add(whoosh(), s0 - 0.2, 0.2, pan=-0.3 if i % 2 else 0.3)
+add(chime(88), st[0] + 0.4, 0.07)
+fx = [lambda s0: add(hum(7.0), s0 + 0.3, 0.06), lambda s0: add(pour(6.0) * 0.6, s0 + 0.5, 0.12),
+      lambda s0: [add(plop(), s0 + 0.8 + k * 1.2, 0.1) for k in range(5)],
+      lambda s0: [add(clink(), s0 + 1.5 + k * 2.0, 0.12) for k in range(3)]]
+nv = 0
+for i, (tp, s0) in enumerate(zip(tipos, st)):
+    if tp == "quiz":
+        for k in range(5):
+            add(tick(), s0 + 0.8 + k * 1.0, 0.35)
+            add(tick(), s0 + 1.3 + k * 1.0, 0.18)
+        add(ding_ok(), s0 + 5.8, 0.16)
+    elif tp == "video" and i > 0:
+        fx[nv % len(fx)](s0)
+        nv += 1
+    elif tp == "final":
+        for k in range(8):
+            add(chime(96 + (k % 4) * 2), s0 + 0.4 + k * 0.35, 0.03, pan=-0.6 + k * 0.17)
+        add(chime(84), s0 + 1.2, 0.10)
 
 out = out[: int(T * SR)]
 

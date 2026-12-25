@@ -3,6 +3,19 @@
 Cada día: un vídeo de ~1 min sobre cómo se fabrica un producto de belleza para mujer.
 Todo en vídeo real (Veo), 5 pasos + 2 preguntas con cuenta atrás + final, música y efectos.
 
+## Formatos (ir cambiando: según el día de la semana, hora de Francia)
+El guion admite cualquier número y orden de escenas (tipos "video", "quiz", "final") y un campo "musica"
+("suave", "alegre", "misterio", "elegante"). Los quiz pueden tener 2 o 3 opciones.
+- Lunes y jueves — **Paso a paso + 2 preguntas** (como guion_ejemplo.json). Música "suave".
+- Martes y viernes — **¿Verdad o mito?**: gancho "¿Verdad o mito?…", pasos intercalados con 3 quiz de opciones
+  ["Verdad", "Mito"] sobre creencias del producto (usar fondos q1, q2 y fin). Música "misterio".
+- Miércoles y sábado — **Adivina el producto**: el gancho y los pasos NO dicen qué producto es
+  ("¿Adivinas qué se está fabricando?"), etiquetas "PISTA 1…"; antes del final un quiz "¿Qué producto es?" con 3 opciones;
+  titulo_final lo revela. Música "alegre".
+- Domingo — **5 datos que no sabías**: etiquetas "DATO 1…DATO 5" sobre los 5 clips (puede repetirse un clip con otro
+  "inicio"), 1 solo quiz en medio. Música "elegante".
+Cambiar también el texto del gancho y del final cada día (nada de copiar el del día anterior). Duración total ≥ 55 s.
+
 ## Productos ya hechos (no repetir)
 Ver `productos_hechos.txt` (uno por línea). Añadir el nuevo al terminar.
 
