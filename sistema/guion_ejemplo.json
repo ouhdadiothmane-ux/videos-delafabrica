@@ -1,0 +1,17 @@
+{
+  "producto": "champú",
+  "src": "src",
+  "final_clip": "llenado",
+  "titulo_final": "¡Y así se hace tu champú!",
+  "escenas": [
+    {"tipo": "video", "clip": "pelo", "dur": 3.6, "texto": "¿Sabías que la ESPUMA no es lo que limpia tu pelo?", "size": 58, "hl": "ESPUMA"},
+    {"tipo": "video", "clip": "tanque", "etiqueta": "PASO 1", "texto": "En un tanque gigante se mezcla agua con limpiadores suaves llamados tensioactivos", "size": 46},
+    {"tipo": "video", "clip": "aceite", "etiqueta": "PASO 2", "texto": "Se añaden aceite de argán, vitaminas y el perfume que tendrá tu champú"},
+    {"tipo": "quiz", "fondo": "q1", "pregunta": "¿Qué es lo que de verdad limpia tu pelo?", "opciones": ["La espuma", "Los tensioactivos", "El agua caliente"], "correcta": 1, "explicacion": "Los tensioactivos atrapan la grasa y el agua se la lleva"},
+    {"tipo": "video", "clip": "prueba", "etiqueta": "PASO 3", "texto": "En el laboratorio se prueba la espuma, la textura y el pH para que no irrite"},
+    {"tipo": "video", "clip": "llenado", "etiqueta": "PASO 4", "texto": "Una máquina llena los botes con la cantidad exacta y les pone el tapón", "y": 1180},
+    {"tipo": "quiz", "fondo": "q2", "pregunta": "¿Por qué el champú cuesta más en el pelo muy sucio?", "opciones": ["Está caducado", "Por la grasa", "Por el agua fría"], "correcta": 1, "explicacion": "La grasa frena la espuma: por eso el segundo lavado hace más"},
+    {"tipo": "video", "clip": "pelo", "etiqueta": "PASO 5", "texto": "Y así llega a tu ducha: un poco de champú y un pelo limpio y suave"},
+    {"tipo": "final"}
+  ]
+}
