@@ -1,5 +1,19 @@
 # Vídeo diario "Así se hace" (@delafabricaati)
 
+## ESTILO ACTUAL (desde el 28-12-2026): estilo 2 — realista y que enganche
+Usar SIEMPRE `plantilla2.py` + `audio2.py` y un guion como `guion_ejemplo2.json`:
+- Escenas tipo "plano" de ~3,8 s (cada clip de 8 s se usa en 2 planos: inicio 0 y 4), cortes rápidos (xf 0.15).
+- Primer plano = GANCHO de 2,5 s con el plano más impactante y una frase de curiosidad grande
+  ("Esto es lo que hay DENTRO de tu…", "Nunca vas a mirar tu … igual", "Por esto tu … cuesta tanto"), palabra clave en "hl".
+- Subtítulos cortos tipo TikTok (≤ 50 caracteres, blanco con borde negro, 1 palabra en amarillo con "hl").
+- 2 quiz como pausa (o los del formato del día), final "final2" con titulo_final + pregunta para comentarios.
+- Sonido REAL de los clips de Veo (máquinas, líquidos, brocha) + música baja: lo hace audio2.py.
+- Duración 58–65 s (para el programa de recompensas de TikTok hace falta > 1 min: apuntar a 61–64 s).
+- Prompts de Veo: pedir siempre "oddly satisfying, ASMR sounds of the machine/liquid, macro, slow motion, photorealistic,
+  no text, no music, no voices". Gancho: el plano más "satisfying" (líquido brillante girando, polvo cayendo, brocha con destellos).
+Los formatos por día de la semana siguen valiendo, adaptados a planos (las pistas/datos/pasos van como subtítulos).
+
+
 Cada día: un vídeo de ~1 min sobre cómo se fabrica un producto de belleza para mujer.
 Todo en vídeo real (Veo), 5 pasos + 2 preguntas con cuenta atrás + final, música y efectos.
 
