@@ -1,0 +1,23 @@
+{
+  "producto": "bálsamo labial",
+  "src": "/home/claude/trabajo/src",
+  "final_clip": "aplicar",
+  "titulo_final": "¡Y así se hace tu bálsamo labial!",
+  "musica": "misterio",
+  "xf": 0.15,
+  "escenas": [
+    {"tipo": "plano", "clip": "aplicar", "inicio": 1.0, "dur": 2.6, "gancho": true, "texto": "¿Verdad o MITO? Lo que esconde tu bálsamo", "hl": "MITO?"},
+    {"tipo": "plano", "clip": "cera", "inicio": 0.0, "texto": "Todo empieza con cera de abeja y karité", "hl": "karité"},
+    {"tipo": "plano", "clip": "cera", "inicio": 4.0, "texto": "Se funden juntas a unos 70 °C", "hl": "70"},
+    {"tipo": "quiz", "fondo": "q1", "pregunta": "¿Verdad o mito? Los labios no tienen glándulas de grasa", "opciones": ["Verdad", "Mito"], "correcta": 0, "explicacion": "Verdad: por eso se resecan tan rápido y piden bálsamo"},
+    {"tipo": "plano", "clip": "vertido", "inicio": 0.0, "texto": "Se añaden aceites, vitamina E y color", "hl": "vitamina"},
+    {"tipo": "plano", "clip": "vertido", "inicio": 4.0, "texto": "La mezcla caliente se vierte en moldes", "hl": "moldes"},
+    {"tipo": "plano", "clip": "lab", "inicio": 0.0, "texto": "En el laboratorio se prueba cada lote", "hl": "lote"},
+    {"tipo": "quiz", "fondo": "q2", "pregunta": "¿Verdad o mito? El bálsamo labial crea adicción", "opciones": ["Verdad", "Mito"], "correcta": 1, "explicacion": "Mito: no engancha. Pero el mentol o el alcanfor pueden resecar"},
+    {"tipo": "plano", "clip": "lab", "inicio": 4.0, "texto": "Textura, dureza y punto de fusión", "hl": "dureza"},
+    {"tipo": "plano", "clip": "envasado", "inicio": 0.0, "texto": "Se enfría, se desmolda y va a su tubo", "hl": "tubo"},
+    {"tipo": "quiz", "fondo": "fin", "pregunta": "¿Verdad o mito? Lamerse los labios los hidrata", "opciones": ["Verdad", "Mito"], "correcta": 1, "explicacion": "Mito: la saliva se evapora y los deja aún más secos"},
+    {"tipo": "plano", "clip": "envasado", "inicio": 4.0, "texto": "Tapón, caja… y listo para tus labios", "hl": "labios"},
+    {"tipo": "final2", "clip": "aplicar", "inicio": 2.0, "dur": 4.5, "hl": "bálsamo", "texto": "¿Cuántas acertaste de 3? Dime qué producto quieres ver mañana"}
+  ]
+}
