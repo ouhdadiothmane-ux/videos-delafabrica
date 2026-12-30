@@ -1,0 +1,24 @@
+{
+  "producto": "gloss",
+  "src": "/home/claude/trabajo/src",
+  "final_clip": "aplicar",
+  "titulo_final": "¡Era un GLOSS! Así se hace tu brillo de labios",
+  "musica": "alegre",
+  "xf": 0.15,
+  "escenas": [
+    {"tipo": "plano", "clip": "aplicar", "inicio": 1.0, "dur": 2.6, "gancho": true, "texto": "¿ADIVINAS qué se está fabricando aquí?", "hl": "ADIVINAS"},
+    {"tipo": "plano", "clip": "mezcla", "inicio": 0.0, "texto": "PISTA 1: empieza con un aceite espeso", "hl": "espeso"},
+    {"tipo": "plano", "clip": "mezcla", "inicio": 4.0, "texto": "Brillante y pegajoso, como la miel", "hl": "miel"},
+    {"tipo": "plano", "clip": "pigmento", "inicio": 0.0, "texto": "PISTA 2: se añaden pigmentos rosas", "hl": "rosas"},
+    {"tipo": "quiz", "fondo": "q1", "pregunta": "¿Qué da ese brillo nacarado?", "opciones": ["Purpurina", "Mica", "Azúcar"], "correcta": 1, "explicacion": "La mica: un mineral en láminas que refleja la luz"},
+    {"tipo": "plano", "clip": "pigmento", "inicio": 4.0, "texto": "…y polvo de mica que brilla", "hl": "mica"},
+    {"tipo": "plano", "clip": "lab", "inicio": 0.0, "texto": "PISTA 3: en el laboratorio se estira", "hl": "estira"},
+    {"tipo": "plano", "clip": "lab", "inicio": 4.0, "texto": "Debe brillar sin pegar demasiado", "hl": "brillar"},
+    {"tipo": "plano", "clip": "envasado", "inicio": 0.0, "texto": "PISTA 4: tubos pequeños y transparentes", "hl": "transparentes"},
+    {"tipo": "plano", "clip": "envasado", "inicio": 4.0, "texto": "Con un aplicador de esponja", "hl": "esponja"},
+    {"tipo": "quiz", "fondo": "q2", "pregunta": "¿Qué producto es?", "opciones": ["Esmalte", "Gloss", "Sérum"], "correcta": 1, "explicacion": "¡Un gloss! Brillo de labios con color"},
+    {"tipo": "plano", "clip": "aplicar", "inicio": 4.0, "texto": "Una pasada de aplicador…", "hl": "aplicador"},
+    {"tipo": "plano", "clip": "aplicar", "inicio": 0.0, "texto": "…y tus labios brillan al instante", "hl": "brillan"},
+    {"tipo": "final2", "clip": "aplicar", "inicio": 2.0, "dur": 4.5, "hl": "GLOSS!", "texto": "¿Lo adivinaste a la primera? Dime qué producto quieres ver mañana"}
+  ]
+}
