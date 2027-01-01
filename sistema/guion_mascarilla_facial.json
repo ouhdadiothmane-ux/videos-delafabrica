@@ -3,22 +3,20 @@
   "src": "/home/claude/trabajo/src",
   "final_clip": "envasado",
   "titulo_final": "¡Y así se hace tu mascarilla de arcilla!",
-  "musica": "suave",
+  "musica": "misterio",
   "xf": 0.15,
   "escenas": [
-    {"tipo": "plano", "clip": "aplicar", "inicio": 1.0, "dur": 2.6, "gancho": true, "texto": "Nunca vas a mirar tu MASCARILLA igual", "hl": "MASCARILLA"},
-    {"tipo": "plano", "clip": "arcilla", "inicio": 0.0, "texto": "Todo empieza con arcilla en polvo", "hl": "arcilla"},
-    {"tipo": "plano", "clip": "arcilla", "inicio": 4.0, "texto": "Se mezcla con agua y glicerina", "hl": "glicerina"},
-    {"tipo": "plano", "clip": "pasta", "inicio": 0.0, "texto": "Las aspas giran hasta crear una pasta", "hl": "pasta"},
-    {"tipo": "quiz", "fondo": "q1", "pregunta": "¿Qué es la arcilla rosa?", "opciones": ["Arcilla teñida", "Blanca + roja", "Barro de río"], "correcta": 1, "explicacion": "Una mezcla de arcilla blanca (caolín) y arcilla roja"},
-    {"tipo": "plano", "clip": "pasta", "inicio": 4.0, "texto": "Unas gotas de aceite para no resecar", "hl": "aceite"},
+    {"tipo": "plano", "clip": "arcilla", "inicio": 1.0, "dur": 2.6, "gancho": true, "texto": "¿VERDAD o mito? Lo que nadie te cuenta de tu mascarilla", "hl": "VERDAD"},
+    {"tipo": "plano", "clip": "arcilla", "inicio": 4.0, "texto": "Todo empieza con arcilla en polvo", "hl": "arcilla"},
+    {"tipo": "plano", "clip": "pasta", "inicio": 0.0, "texto": "Se mezcla con agua y glicerina", "hl": "glicerina"},
+    {"tipo": "quiz", "fondo": "q1", "pregunta": "La arcilla rosa es blanca + roja", "opciones": ["Verdad", "Mito"], "correcta": 0, "explicacion": "Verdad: caolín blanco mezclado con arcilla roja"},
+    {"tipo": "plano", "clip": "pasta", "inicio": 4.0, "texto": "Las aspas giran hasta crear una pasta", "hl": "pasta"},
     {"tipo": "plano", "clip": "lab", "inicio": 0.0, "texto": "En el laboratorio se revisa la textura", "hl": "textura"},
+    {"tipo": "quiz", "fondo": "q2", "pregunta": "La arcilla «saca las toxinas» de la piel", "opciones": ["Verdad", "Mito"], "correcta": 1, "explicacion": "Mito: lo que absorbe es el exceso de grasa"},
     {"tipo": "plano", "clip": "lab", "inicio": 4.0, "texto": "Debe extenderse fina y sin grumos", "hl": "grumos"},
-    {"tipo": "plano", "clip": "envasado", "inicio": 0.0, "texto": "La máquina llena cada tarro", "hl": "tarro"},
-    {"tipo": "plano", "clip": "envasado", "inicio": 4.0, "texto": "Y lo cierra en segundos", "hl": "segundos"},
-    {"tipo": "quiz", "fondo": "q2", "pregunta": "¿Cuánto tiempo se deja puesta?", "opciones": ["2 minutos", "10-15 minutos", "Toda la noche"], "correcta": 1, "explicacion": "Unos 10-15 min: si se seca del todo, tira de la piel"},
-    {"tipo": "plano", "clip": "aplicar", "inicio": 4.0, "texto": "Una capa con la brocha…", "hl": "brocha"},
-    {"tipo": "plano", "clip": "aplicar", "inicio": 0.0, "texto": "…y la arcilla absorbe el exceso de grasa", "hl": "grasa"},
-    {"tipo": "final2", "clip": "envasado", "inicio": 2.0, "dur": 4.5, "hl": "arcilla!", "texto": "¿Acertaste las 2? Dime qué producto quieres ver mañana"}
+    {"tipo": "plano", "clip": "envasado", "inicio": 0.0, "texto": "La máquina llena cada tarro en segundos", "hl": "tarro"},
+    {"tipo": "quiz", "fondo": "fin", "pregunta": "Si tira y se agrieta, funciona mejor", "opciones": ["Verdad", "Mito"], "correcta": 1, "explicacion": "Mito: retírala antes de que se seque del todo"},
+    {"tipo": "plano", "clip": "aplicar", "inicio": 1.0, "texto": "Una capa fina, 10-15 minutos…", "hl": "10-15"},
+    {"tipo": "final2", "clip": "envasado", "inicio": 2.0, "dur": 4.5, "hl": "arcilla!", "texto": "¿Cuántos mitos acertaste? Dime qué producto quieres ver mañana"}
   ]
 }
